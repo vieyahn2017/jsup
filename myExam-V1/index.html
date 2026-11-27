@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>试题查看</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <div class="brand">试题查看</div>
+      <select id="examSelect" class="exam-select" aria-label="选择考试"></select>
+    </div>
+    <div class="topbar-right">
+      <span id="examMeta" class="exam-meta"></span>
+      <label class="answer-toggle">
+        <input id="showAnswer" type="checkbox" checked>
+        <span>显示答案</span>
+      </label>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <div id="summary" class="summary"></div>
+      <nav id="nav" class="nav"></nav>
+    </aside>
+
+    <section id="content" class="content">
+      <div class="empty-state">正在加载题库…</div>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

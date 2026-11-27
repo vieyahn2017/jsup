@@ -1,0 +1,1588 @@
+[
+    {
+        "subjectId": "1584900965881163777",
+        "subjectTitle": "每一种UML建模图都对应有各自不同的核心建模元素，其中顺序图（Sequence Diagram）的关键建模元素有哪些（  ）",
+        "subjectType": "2",
+        "answer": "1584900973326053378&1584900973326053380",
+        "language": "",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "1584900973321859074",
+                "optionTitle": "A. 控制流（Control Flow）"
+            },
+            {
+                "optionId": "1584900973326053378",
+                "optionTitle": "B. 对象/角色（Object/Role）"
+            },
+            {
+                "optionId": "1584900973326053379",
+                "optionTitle": "C. 状态（State）"
+            },
+            {
+                "optionId": "1584900973326053380",
+                "optionTitle": "D. 消息（Message）"
+            }
+        ]
+    },
+    {
+        "subjectId": "2928969",
+        "subjectTitle": "在 printf 系列函数中，下列哪个格式化占位符有可能导致内存任意写风险：",
+        "subjectType": "1",
+        "answer": "8729594",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "8729593",
+                "optionTitle": "A. %p"
+            },
+            {
+                "optionId": "8729594",
+                "optionTitle": "B. %n"
+            },
+            {
+                "optionId": "8729595",
+                "optionTitle": "C. %s"
+            },
+            {
+                "optionId": "8729596",
+                "optionTitle": "D. %d"
+            }
+        ]
+    },
+    {
+        "subjectId": "2928974",
+        "subjectTitle": "根据《C++语言编程规范》，以下代码符合switch语句相关条款的是（）",
+        "subjectType": "1",
+        "answer": "9144814",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "9144811",
+                "optionTitle": "A. ```cpp\r\nswitch (color) {\r\n    case Color::RED:\r\n        DoRedThing();\r\n        break;\r\n    case Color::GREEN:\r\n        DoGreenThing();\r\n    case Color::BLUE:\r\n        DoBlueThing();\r\n        break;\r\n}\r\n```"
+            },
+            {
+                "optionId": "9144812",
+                "optionTitle": "B. ```cpp\r\nswitch (color) {\r\n    default:\r\n        DoDefault();\r\n        break;\r\n}\r\n```"
+            },
+            {
+                "optionId": "9144813",
+                "optionTitle": "C. ```cpp\r\nswitch (color) {\r\n    case Color::RED:\r\n    default:\r\n        DoDefault();\r\n        break;\r\n}\r\n```"
+            },
+            {
+                "optionId": "9144814",
+                "optionTitle": "D. ```cpp\r\nswitch (color) {\r\n    case Color::RED:\r\n        DoRedThing();\r\n        break;\r\n    case Color::GREEN:\r\n        DoGreenThing();\r\n        break;\r\n    case Color::BLUE:\r\n        DoBlueThing();\r\n        break;\r\n    default:\r\n        DoDefault();\r\n        break;\r\n}\r\n```"
+            }
+        ]
+    },
+    {
+        "subjectId": "2928983",
+        "subjectTitle": "以下均为涉及动态内存管理的现代C++代码，分配的内存都只在局部使用，return之前要保证释放。其中符合C++语言编程规范的原则、要求和建议的是（）",
+        "subjectType": "1",
+        "answer": "9174690",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "9174689",
+                "optionTitle": "A. ```cpp\r\nImage* imageA = new Image;\r\nImage* imageB = new Image;\r\n// ...\r\nif (ProcFail()) {\r\n    delete imageA;\r\n    delete imageB;\r\n    return;\r\n}\r\n// ...\r\ndelete imageA;\r\ndelete imageB;\r\nreturn;\r\n```"
+            },
+            {
+                "optionId": "9174690",
+                "optionTitle": "B. ```cpp\r\nauto imageA = std::make_unique<Image>();\r\nauto imageB = std::make_unique<Image>();\r\n// ...\r\nif (ProcFail()) {\r\n    return;\r\n}\r\n// ...\r\nreturn;\r\n```"
+            },
+            {
+                "optionId": "9174691",
+                "optionTitle": "C. ```cpp\r\nauto imageA = std::make_shared<Image>();\r\nauto imageB = std::make_shared<Image>();\r\n// ...\r\nif (ProcFail()) {\r\n    return;\r\n}\r\n// ...\r\nreturn;\r\n```"
+            },
+            {
+                "optionId": "9174692",
+                "optionTitle": "D. ```cpp\r\nstd::auto_ptr<Image> imageA(new image);\r\nstd::auto_ptr<Image> imageB(new image);\r\n// ...\r\nif (ProcFail()) {\r\n    return;\r\n}\r\n// ...\r\nreturn;\r\n```"
+            }
+        ]
+    },
+    {
+        "subjectId": "2928984",
+        "subjectTitle": "下面代码中，哪一项**违反**了C++语言编程规范对于字面量的规定？（）",
+        "subjectType": "1",
+        "answer": "9156185",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "9156185",
+                "optionTitle": "A. ```cpp\r\nint errorCode = 5;\r\n```"
+            },
+            {
+                "optionId": "9156186",
+                "optionTitle": "B. ```cpp\r\nint timeInSeconds = timeInHours * 60 * 60;\r\n```"
+            },
+            {
+                "optionId": "9156187",
+                "optionTitle": "C. ```cpp\r\nfloat middlePoint = totalLength / 2;\r\n```"
+            },
+            {
+                "optionId": "9156188",
+                "optionTitle": "D. ```cpp\r\nconstexpr int MEGABYTES_NEEDED_BY_VISUAL_STUDIO_2017 = 4096;\r\n```"
+            }
+        ]
+    },
+    {
+        "subjectId": "2928985",
+        "subjectTitle": "下面代码中，符合C++语言编程规范的是（）",
+        "subjectType": "1",
+        "answer": "8929387",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "8929384",
+                "optionTitle": "A. ```cpp\r\n#define BOARD_COUNT 64\r\n\r\nOspBoard neBoards[BOARD_COUNT];\r\n```"
+            },
+            {
+                "optionId": "8929385",
+                "optionTitle": "B. ```cpp\r\nenum WeekDay {\r\n    SUNDAY_ZERO = 0,\r\n    MONDAY_ONE = 1,\r\n    TUESDAY_TWO = 2,\r\n    WEDNESDAY_THREE = 3,\r\n    THURSDAY_FOUR = 4,\r\n    FRIDAY_FIVE = 5,\r\n    SATURDAY_SIX = 6\r\n};\r\n```"
+            },
+            {
+                "optionId": "8929386",
+                "optionTitle": "C. ```cpp\r\nenum ScoreLevel {\r\n    BELOW_AVERAGE = 50,\r\n    PASSED = 60,\r\n    GOOD = 80,\r\n    GROUP_THRESHOLD = 80,\r\n    EXCELLENT = 90\r\n};\r\n```"
+            },
+            {
+                "optionId": "8929387",
+                "optionTitle": "D. ```cpp\r\nenum class ThreadState {\r\n    PENDING,\r\n    RUNNING,\r\n    WAITING,\r\n    SUSPENDED,\r\n    INVALID\r\n};\r\n\r\nenum class MsgState {\r\n    SENDING,\r\n    WAITING,\r\n    FINISHED,\r\n    INVALID\r\n};\r\n```"
+            }
+        ]
+    },
+    {
+        "subjectId": "2928986",
+        "subjectTitle": "根据C++语言编程规范，下面哪种写法是推荐的？",
+        "subjectType": "1",
+        "answer": "9174660",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "9174657",
+                "optionTitle": "A. ```cpp\r\nint sum = number++ + number++;\r\n```"
+            },
+            {
+                "optionId": "9174658",
+                "optionTitle": "B. ```cpp\r\nint sum = (number++) + (number++);\r\n```"
+            },
+            {
+                "optionId": "9174659",
+                "optionTitle": "C. ```cpp\r\nint result = Fun(number++, number);\r\n```"
+            },
+            {
+                "optionId": "9174660",
+                "optionTitle": "D. ```cpp\r\nnumber++;\r\nint sum = number + number;\r\n```"
+            }
+        ]
+    },
+    {
+        "subjectId": "2929605",
+        "subjectTitle": "当类的继承方式为私有继承时，基类中的公有成员和保护成员都以( )成员身份出现在派生类中，而基类的私有成员在派生类中不可访问。",
+        "subjectType": "1",
+        "answer": "8558922",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "8558921",
+                "optionTitle": "A. 不可见"
+            },
+            {
+                "optionId": "8558922",
+                "optionTitle": "B. 私有"
+            },
+            {
+                "optionId": "8558923",
+                "optionTitle": "C. 保护"
+            },
+            {
+                "optionId": "8558924",
+                "optionTitle": "D. 公有"
+            }
+        ]
+    },
+    {
+        "subjectId": "2929754",
+        "subjectTitle": "如下demo代码的输出是什么（）\r\n```cpp\r\n#include <iostream>\r\n#include <cstdint>\r\n\r\nint main()\r\n{\r\n    std::uint32_t i = 10;\r\n    std::cout << i << \", \";\r\n    std::cout << sizeof(i++) << \", \";\r\n    std::cout << i;\r\n    return 0;\r\n}\r\n```",
+        "subjectType": "1",
+        "answer": "8559076",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "8559073",
+                "optionTitle": "A. `10, 10, 11`"
+            },
+            {
+                "optionId": "8559074",
+                "optionTitle": "B. `10, 11, 11`"
+            },
+            {
+                "optionId": "8559075",
+                "optionTitle": "C. `10, 4, 11`"
+            },
+            {
+                "optionId": "8559076",
+                "optionTitle": "D. `10, 4, 10`"
+            }
+        ]
+    },
+    {
+        "subjectId": "2929756",
+        "subjectTitle": "关于原子操作，以下说法错误的是",
+        "subjectType": "1",
+        "answer": "8559115",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "8559114",
+                "optionTitle": "A. 原子操作是实现无锁算法的基础"
+            },
+            {
+                "optionId": "8559115",
+                "optionTitle": "B. bool与std::atomic_bool的读写都是不可分割的，因此多线程里面使用bool就行"
+            },
+            {
+                "optionId": "8559116",
+                "optionTitle": "C. 使用原子操作需要选择合适的memory order"
+            },
+            {
+                "optionId": "8559117",
+                "optionTitle": "D. 使用原子操作通常比加锁性能高"
+            }
+        ]
+    },
+    {
+        "subjectId": "2929758",
+        "subjectTitle": "关于泛型算法，以下说法错误的是（）",
+        "subjectType": "1",
+        "answer": "8919132",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "8919131",
+                "optionTitle": "A. 编写代码时，如果能在标准库中找到契合自己需求的泛型算法，则应该尽量使用库函数，这可以提升代码的可读性和健壮性"
+            },
+            {
+                "optionId": "8919132",
+                "optionTitle": "B. 算法应该自己实现，这样才能完全满足自己的需要"
+            },
+            {
+                "optionId": "8919133",
+                "optionTitle": "C. 泛型算法可以使用于不同的容器类型和元素类型"
+            },
+            {
+                "optionId": "8919134",
+                "optionTitle": "D. 泛型算法通过迭代器来解除对具体容器的依赖"
+            }
+        ]
+    },
+    {
+        "subjectId": "2929759",
+        "subjectTitle": "以下程序中，Test()函数的输出是:\r\n```cpp\r\nclass Base {\r\npublic:\r\n    static void Func() { cout << \"Base::Static Function\" << endl; }\r\n};\r\n\r\nclass Derived : public Base {\r\npublic:\r\n    explicit Derived(int id) : id(id) {}\r\n    static void Func() { cout << \"Derived::Static Function\" << endl; }\r\n\r\nprivate:\r\n    int id;\r\n};\r\n\r\nvoid Test()\r\n{\r\n    Derived a(0);\r\n    Base b;\r\n    a.Func();\r\n    b.Func();\r\n\r\n    Derived* c = new Derived(0);\r\n    Base* d = c;\r\n    c->Func();\r\n    d->Func();\r\n\r\n    delete c;\r\n}\r\n```",
+        "subjectType": "1",
+        "answer": "8559142",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "8559142",
+                "optionTitle": "A. ```\r\nDerived::Static Function\r\nBase::Static Function\r\nDerived::Static Function\r\nBase::Static Function\r\n```"
+            },
+            {
+                "optionId": "8559143",
+                "optionTitle": "B. ```\r\nDerived::Static Function\r\nDerived::Static Function\r\nDerived::Static Function\r\nBase::Static Function\r\n```"
+            },
+            {
+                "optionId": "8559144",
+                "optionTitle": "C. ```\r\nBase::Static Function\r\nBase::Static Function\r\nDerived::Static Function\r\nBase::Static Function\r\n```"
+            },
+            {
+                "optionId": "8559145",
+                "optionTitle": "D. ```\r\nDerived::Static Function\r\nDerived::Static Function\r\nDerived::Static Function\r\nDerived::Static Function\r\n```"
+            }
+        ]
+    },
+    {
+        "subjectId": "2929762",
+        "subjectTitle": "下列关于函数调用说法错误的是（）",
+        "subjectType": "1",
+        "answer": "9156129",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "9156129",
+                "optionTitle": "A. 参数传递时，传值一定比传指针的效率低。"
+            },
+            {
+                "optionId": "9156130",
+                "optionTitle": "B. 参数传递时，传引用通常和传指针效率一样。"
+            },
+            {
+                "optionId": "9156131",
+                "optionTitle": "C. 在传递引用参数和指针都允许的情况下，推荐传递引用。"
+            },
+            {
+                "optionId": "9156132",
+                "optionTitle": "D. 函数不能返回局部变量的指针或引用，局部变量在函数调用结束后会被释放。"
+            }
+        ]
+    },
+    {
+        "subjectId": "2929763",
+        "subjectTitle": "下列现代C++代码打印输出结果为（）\r\n```cpp\r\n#include <iostream>\r\n\r\nusing namespace std;\r\n\r\nclass Foo {\r\npublic:\r\n    Foo() = default;\r\n    Foo(const Foo& foo) { cout << \"Foo(const Foo& foo)\" << endl; }\r\n    Foo(Foo&& foo) { cout << \"Foo(Foo&& foo)\" << endl; }\r\n\r\n    Foo& operator=(const Foo& foo)\r\n    {\r\n        cout << \"operator=(const Foo& foo)\" << endl;\r\n        return *this;\r\n    }\r\n\r\n    Foo& operator=(Foo&& foo)\r\n    {\r\n        cout << \"operator=(Foo&& foo)\" << endl;\r\n        return *this;\r\n    }\r\n};\r\n\r\nFoo GetFoo()\r\n{\r\n    Foo foo;\r\n    return foo;\r\n}\r\n\r\nint main()\r\n{\r\n    Foo foo;\r\n    foo = GetFoo();\r\n    return 0;\r\n}\r\n```",
+        "subjectType": "1",
+        "answer": "9977405",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "9977402",
+                "optionTitle": "A. `Foo(const Foo& foo)`"
+            },
+            {
+                "optionId": "9977403",
+                "optionTitle": "B. `Foo(Foo&& foo)`"
+            },
+            {
+                "optionId": "9977404",
+                "optionTitle": "C. ```\r\nFoo(const Foo& foo)\r\noperator=(Foo&& foo)\r\n```"
+            },
+            {
+                "optionId": "9977405",
+                "optionTitle": "D. `operator=(Foo&& foo)`"
+            }
+        ]
+    },
+    {
+        "subjectId": "2929763",
+        "subjectTitle": "下列代码打印输出结果为（）\r\n```cpp\r\n#include <iostream>\r\n#include <climits>\r\n\r\nusing namespace std;\r\n\r\nclass Foo {\r\npublic:\r\n    Foo() {}\r\n    Foo(int val) { value = val; }\r\n\r\n    Foo(Foo& foo)\r\n    {\r\n        value = foo.value;\r\n        cout << \"call Foo(Foo& foo)\" << endl;\r\n    }\r\n\r\n    Foo(Foo&& foo)\r\n    {\r\n        value = foo.value;\r\n        foo.value = 0;\r\n        cout << \"call Foo(Foo&& foo)\" << endl;\r\n    }\r\n\r\n    Foo& operator=(Foo& foo)\r\n    {\r\n        value = foo.value;\r\n        cout << \"call operator=(Foo& foo)\" << endl;\r\n        return *this;\r\n    }\r\n\r\n    Foo& operator=(Foo&& foo)\r\n    {\r\n        value = foo.value;\r\n        foo.value = 0;\r\n        cout << \"call operator=(Foo&& foo)\" << endl;\r\n        return *this;\r\n    }\r\n\r\nprivate:\r\n    int value;\r\n};\r\n\r\nFoo operator\"\" fo(unsigned long long value) \r\n{\r\n    if (value < INT_MAX) {\r\n        return Foo(static_cast<int>(value));\r\n    } else {\r\n        throw \"Over Range\";\r\n    }\r\n}\r\n\r\nint main()\r\n{\r\n    Foo foo;\r\n    foo = 123fo;\r\n    return 0;\r\n}\r\n```",
+        "subjectType": "1",
+        "answer": "8929347",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "8929344",
+                "optionTitle": "A. ```call Foo(Foo& foo)```"
+            },
+            {
+                "optionId": "8929345",
+                "optionTitle": "B. ```call Foo(Foo&& foo)```"
+            },
+            {
+                "optionId": "8929346",
+                "optionTitle": "C. ```call operator=(Foo& foo)```"
+            },
+            {
+                "optionId": "8929347",
+                "optionTitle": "D. ```call operator=(Foo&& foo)```"
+            }
+        ]
+    },
+    {
+        "subjectId": "2929764",
+        "subjectTitle": "以下程序的输出结果为（ ）\r\n```cpp\r\nint main()\r\n{\r\n    char s1[40] = \"country\";\r\n    char s2[20] = \"side\";\r\n    int i = 0;\r\n    int j = 0;\r\n    while (s1[i] != '0') {\r\n        i++;\r\n    }\r\n    while (s2[j] != '0') {\r\n        s1[i++] = s2[j++];\r\n    }\r\n    s1[i] = '0';\r\n    std::cout << std::string(s1) << std::endl;\r\n    return 0;\r\n}\r\n```",
+        "subjectType": "1",
+        "answer": "8919174",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "8919171",
+                "optionTitle": "A. side"
+            },
+            {
+                "optionId": "8919172",
+                "optionTitle": "B. country"
+            },
+            {
+                "optionId": "8919173",
+                "optionTitle": "C. sidetry"
+            },
+            {
+                "optionId": "8919174",
+                "optionTitle": "D. countryside"
+            }
+        ]
+    },
+    {
+        "subjectId": "2929766",
+        "subjectTitle": "根据C++语言编程规范，针对cpp文件中不需要导出的变量，常量或者函数，下列哪种说法是正确的？",
+        "subjectType": "1",
+        "answer": "9174667",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "9174665",
+                "optionTitle": "A. 只能使用static修饰"
+            },
+            {
+                "optionId": "9174666",
+                "optionTitle": "B. 只能用匿名namespace封装"
+            },
+            {
+                "optionId": "9174667",
+                "optionTitle": "C. 可以使用匿名namespace封装或static修饰，推荐用匿名namespace"
+            },
+            {
+                "optionId": "9174668",
+                "optionTitle": "D. 可以使用匿名namespace封装或static修饰，推荐用static"
+            }
+        ]
+    },
+    {
+        "subjectId": "2929769",
+        "subjectTitle": "以下声明的含义是（）\r\n```cpp\r\nchar (*epsilon)();\r\n```",
+        "subjectType": "1",
+        "answer": "9156173",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "9156173",
+                "optionTitle": "A. 一个函数指针，其指向的函数无参数，且返回类型为char"
+            },
+            {
+                "optionId": "9156174",
+                "optionTitle": "B. 一个函数指针，其指向的函数参数类型为char"
+            },
+            {
+                "optionId": "9156175",
+                "optionTitle": "C. 一个无参数的函数，其返回值类型为char"
+            },
+            {
+                "optionId": "9156176",
+                "optionTitle": "D. 一个参数类型为char的函数"
+            }
+        ]
+    },
+    {
+        "subjectId": "2929772",
+        "subjectTitle": "以下代码的运行输出结果是（ ）\r\n```cpp\r\n#include <iostream>\r\n\r\nclass Data {\r\npublic:\r\n    void PrintCount()\r\n    {\r\n        do {\r\n            int count = 3;\r\n            std::cout << count;\r\n        } while (0);\r\n        std::cout << count;\r\n    }\r\n\r\nprivate:\r\n    int count = 4;\r\n};\r\n\r\nint main()\r\n{\r\n    Data data;\r\n    data.PrintCount();\r\n    return 0;\r\n}\r\n```",
+        "subjectType": "1",
+        "answer": "11548499",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "11548498",
+                "optionTitle": "A. 33"
+            },
+            {
+                "optionId": "11548499",
+                "optionTitle": "B. 34"
+            },
+            {
+                "optionId": "11548500",
+                "optionTitle": "C. 43"
+            },
+            {
+                "optionId": "11548501",
+                "optionTitle": "D. 44"
+            }
+        ]
+    },
+    {
+        "subjectId": "2929772_0",
+        "subjectTitle": "下述程序将输出()\r\n```\r\n#include <iostream>\r\n\r\nint count = 10;\r\nclass Data {\r\npublic:\r\n    void PrintCount()\r\n    {\r\n        do {\r\n            int count = 30;\r\n            std::cout << count << std::endl;\r\n        } while(0);\r\n        std::cout << count << std::endl;\r\n    }\r\n\r\nprivate:\r\n    int count = 40;\r\n};\r\n\r\nint main()\r\n{\r\n    Data data;\r\n\r\n    data.PrintCount();\r\n    std::cout << count << std::endl;\r\n\r\n    return 0;\r\n}\r\n```",
+        "subjectType": "1",
+        "answer": "8559276",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "8559274",
+                "optionTitle": "A. 10\r\n10\r\n10"
+            },
+            {
+                "optionId": "8559275",
+                "optionTitle": "B. 30\r\n10\r\n10"
+            },
+            {
+                "optionId": "8559276",
+                "optionTitle": "C. 30\r\n40\r\n10"
+            },
+            {
+                "optionId": "8559277",
+                "optionTitle": "D. 40\r\n40\r\n10"
+            }
+        ]
+    },
+    {
+        "subjectId": "2929778",
+        "subjectTitle": "以下程序运行结果是（ ）\r\n```cpp\r\nint g_d = 1;\r\n\r\nvoid Fun(int p)\r\n{\r\n    int g_d = 5;\r\n    g_d += p++;\r\n    cout << g_d;\r\n}\r\n\r\nmain()\r\n{\r\n    int a = 3;\r\n    Fun(a);\r\n    g_d += a++;\r\n    cout << ' ' << g_d;\r\n}\r\n```",
+        "subjectType": "1",
+        "answer": "8725612",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "8725612",
+                "optionTitle": "A. 8 4"
+            },
+            {
+                "optionId": "8725613",
+                "optionTitle": "B. 9 6"
+            },
+            {
+                "optionId": "8725614",
+                "optionTitle": "C. 9 4"
+            },
+            {
+                "optionId": "8725615",
+                "optionTitle": "D. 8 5"
+            }
+        ]
+    },
+    {
+        "subjectId": "2929780",
+        "subjectTitle": "根据C++语言编程规范，当代码中必须将指针转换为整数时，可以使用（）类型存放转换后的指针值。",
+        "subjectType": "1",
+        "answer": "9144774",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "9144771",
+                "optionTitle": "A. int"
+            },
+            {
+                "optionId": "9144772",
+                "optionTitle": "B. long"
+            },
+            {
+                "optionId": "9144773",
+                "optionTitle": "C. short"
+            },
+            {
+                "optionId": "9144774",
+                "optionTitle": "D. uintptr_t"
+            }
+        ]
+    },
+    {
+        "subjectId": "2929781",
+        "subjectTitle": "如下代码片段中，table是std::map的一个实例且数据量非常大，若table中不存在对应key的元素可能性比较大，操作性能最优的是（）",
+        "subjectType": "1",
+        "answer": "8559107",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "8559106",
+                "optionTitle": "A. ```cpp\r\nauto it = table.find(key); \r\nif (it != table.end()) {\r\n    it->second = value;\r\n} else {\r\n    table.insert(key, value); \r\n}\r\n```"
+            },
+            {
+                "optionId": "8559107",
+                "optionTitle": "B. ```cpp\r\nauto result = table.emplace(key, value);\r\nif (result.second) { \r\n} else {\r\n    (*(result.first))->second = value;\r\n}\r\n```"
+            },
+            {
+                "optionId": "8559108",
+                "optionTitle": "C. ```cpp\r\nauto  it = table.find(key);\r\nif (it != table.end()) {\r\n    it->second = value;\r\n} else {\r\n    table.emplace(key, value);\r\n}\r\n```"
+            },
+            {
+                "optionId": "8559109",
+                "optionTitle": "D. ```cpp\r\nif (table.count(key) != 0) {\r\n    table [key] = value;\r\n} else {\r\n    table.emplace(key, value); \r\n}\r\n```"
+            }
+        ]
+    },
+    {
+        "subjectId": "2929784",
+        "subjectTitle": "以下关于STL库中set描述错误的是（）",
+        "subjectType": "1",
+        "answer": "8559164",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "8559163",
+                "optionTitle": "A. set是一种关联容器，内部结构采用红黑树的平衡二叉树存储元素。"
+            },
+            {
+                "optionId": "8559164",
+                "optionTitle": "B. set每个元素的值必须唯一，而且系统会根据该值来自动将数据排序。因此可以直接对set中存储元素进行修改，只要保证元素值唯一即可。"
+            },
+            {
+                "optionId": "8559165",
+                "optionTitle": "C. set不支持随机存取。"
+            },
+            {
+                "optionId": "8559166",
+                "optionTitle": "D. set搜索、移除和插入元素时的复杂度通常与元素大小成对数，即 O(log(size()))"
+            }
+        ]
+    },
+    {
+        "subjectId": "2929785",
+        "subjectTitle": "以下关于STL库vector描述错误的是（）",
+        "subjectType": "1",
+        "answer": "9174619",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "9174617",
+                "optionTitle": "A. vector容器默认是在堆中分配内存空间，元素连续存放。"
+            },
+            {
+                "optionId": "9174618",
+                "optionTitle": "B. vector对中间和开始处进行添加删除元素操作，需要移动内存。"
+            },
+            {
+                "optionId": "9174619",
+                "optionTitle": "C. 访问任何元素的时间复杂度都是O(n)。"
+            },
+            {
+                "optionId": "9174620",
+                "optionTitle": "D. vector适用于经常随机访问其中存储的元素，但很少对中间或开始元素进行增删的场景。"
+            }
+        ]
+    },
+    {
+        "subjectId": "2929786",
+        "subjectTitle": "下列示例代码，符合C++语言编程规范的是（）",
+        "subjectType": "1",
+        "answer": "9174638",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "9174637",
+                "optionTitle": "A. `#define MAX_STRING_LEN 20`"
+            },
+            {
+                "optionId": "9174638",
+                "optionTitle": "B. `constexpr int MAX_STRING_LEN = 20;`"
+            },
+            {
+                "optionId": "9174639",
+                "optionTitle": "C. `const int ZERO = 0;`"
+            },
+            {
+                "optionId": "9174640",
+                "optionTitle": "D. `const int XX_TIMER_INTERVAL_300MS = 300;`"
+            }
+        ]
+    },
+    {
+        "subjectId": "2929787",
+        "subjectTitle": "有以下代码：\r\n```cpp\r\nstd::string myStr;\r\nauto it = myStr.begin();\r\nwhile (it != myStr.end()) {\r\n    // 对it迭代器进行操作\r\n}\r\n```\r\n如果想要在while循环体中某处加入调试打印代码，观察程序运行到此处时it迭代器所处的位置，最合理的做法是（）",
+        "subjectType": "1",
+        "answer": "8929367",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "8929364",
+                "optionTitle": "A. ```cpp\r\nstd::cout << *it;\r\n```"
+            },
+            {
+                "optionId": "8929365",
+                "optionTitle": "B. ```cpp\r\nstd::cout << (void*)it;\r\n```"
+            },
+            {
+                "optionId": "8929366",
+                "optionTitle": "C. ```cpp\r\nstd::cout << (int)it;\r\n```"
+            },
+            {
+                "optionId": "8929367",
+                "optionTitle": "D. ```cpp\r\nstd::cout << (it - myStr.begin());\r\n```"
+            }
+        ]
+    },
+    {
+        "subjectId": "2929788",
+        "subjectTitle": "以下代码运行结果是（）\r\n```cpp\r\n#include <iostream>\r\n#include <string>\r\nint main()\r\n{\r\n    std::string alpha[]= { \"A\", \"B\" };\r\n    std::string beta;\r\n\r\n    for (int i = 0; i < 2; i++) {\r\n        beta = alpha[i];\r\n        if (i == 0) {\r\n            beta.insert(1, \"C\");\r\n        } else {\r\n            beta.push_back('D');\r\n        }\r\n        std::cout << beta;\r\n    }\r\n    return 0;\r\n}\r\n```",
+        "subjectType": "1",
+        "answer": "9156160",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "9156157",
+                "optionTitle": "A. CABD"
+            },
+            {
+                "optionId": "9156158",
+                "optionTitle": "B. ACDB"
+            },
+            {
+                "optionId": "9156159",
+                "optionTitle": "C. ABCD"
+            },
+            {
+                "optionId": "9156160",
+                "optionTitle": "D. ACBD"
+            }
+        ]
+    },
+    {
+        "subjectId": "2929831",
+        "subjectTitle": "以下关于线程使用，描述正确的是（）",
+        "subjectType": "1",
+        "answer": "8559264",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "8559262",
+                "optionTitle": "A. std::thread的执行体只能是全局函数。"
+            },
+            {
+                "optionId": "8559263",
+                "optionTitle": "B. 调用new std::thread创建的线程，如果在delete该线程前，该线程没有被join或者detach，delete时不会发生异常，为安全退出。"
+            },
+            {
+                "optionId": "8559264",
+                "optionTitle": "C. 调用std::thread的detach成员函数并返回后，该对象对应的线程仍会继续运行。"
+            },
+            {
+                "optionId": "8559265",
+                "optionTitle": "D. 调用std::thread的join成员函数并返回后，该对象对应的线程仍会继续运行。"
+            }
+        ]
+    },
+    {
+        "subjectId": "2929832",
+        "subjectTitle": "以下关于std::thread线程使用，描述正确的是（）",
+        "subjectType": "1",
+        "answer": "8559269",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "8559266",
+                "optionTitle": "A. 在对线程std::thread对象进行管理时，可以通过std::copy 和std::move实现。"
+            },
+            {
+                "optionId": "8559267",
+                "optionTitle": "B. 一个已经被join的线程对象可以再次被join。"
+            },
+            {
+                "optionId": "8559268",
+                "optionTitle": "C. 一个已经被detach的线程对象可以再次被detach。"
+            },
+            {
+                "optionId": "8559269",
+                "optionTitle": "D. 为了防止忘记调用 join 或 detach，我们可以使用 RAII (Resource Acquisition Is Initialization，资源获取就是初始化)技法管理线程的回收。"
+            }
+        ]
+    },
+    {
+        "subjectId": "2928185",
+        "subjectTitle": "如下对于gtest字符串检查，描述正确的有（）",
+        "subjectType": "2",
+        "answer": "8559049&8559052",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "8559049",
+                "optionTitle": "A. EXPECT_STRNE(str1, str2)：两个字符串内容不同，检查通过"
+            },
+            {
+                "optionId": "8559050",
+                "optionTitle": "B. EXPECT_STRNE(str1, str2)：两个字符串内容相同，检查通过"
+            },
+            {
+                "optionId": "8559051",
+                "optionTitle": "C. ASSERT_GT(val1, val2)：val1的值大于val2时，断言失败"
+            },
+            {
+                "optionId": "8559052",
+                "optionTitle": "D. ASSERT_GT(val1, val2)：val2的值大于val1时，断言失败"
+            }
+        ]
+    },
+    {
+        "subjectId": "2928927",
+        "subjectTitle": "安全函数的使用需严格按照其函数参数的定义使用，否则不能达到安全保护的效果。因此，不应重命名或封装安全函数，以免程序员混淆安全函数与危险函数的使用方式，下面哪些做法是错误的：",
+        "subjectType": "2",
+        "answer": "9156069&9156070&9156071&9156072",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "9156069",
+                "optionTitle": "A. ```c\r\n#define My_snprintf_s snprintf_s\r\n```"
+            },
+            {
+                "optionId": "9156070",
+                "optionTitle": "B. ```c\r\n#define XX_memcpy_s(dest, src, count) memcpy_s(dest, count, src, count)\r\n```"
+            },
+            {
+                "optionId": "9156071",
+                "optionTitle": "C. ```c\r\nvoid *X_memcpy_s(void *dest, const void *src, size_t count)\r\n{\r\n    …\r\n    (void)memcpy_s(dest, count, src, count);\r\n    …\r\n}\r\n```"
+            },
+            {
+                "optionId": "9156072",
+                "optionTitle": "D. ```c\r\nerrno_t YY_memcpy_s(void *dest, size_t destMax, const void *src, size_t count)\r\n{\r\n    return memcpy_s(dest, destMax, src, count);\r\n}\r\n```"
+            }
+        ]
+    },
+    {
+        "subjectId": "2929757",
+        "subjectTitle": "假设有`std::vector<int>`类型的容器coll，需要对其元素从大到小排列，下列写法正确的有",
+        "subjectType": "2",
+        "answer": "9156089&9156090&9156091&9156092",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "9156089",
+                "optionTitle": "A. ```cpp\r\nstd::sort(coll.begin(), coll.end(), std::greater<int>());\r\n```"
+            },
+            {
+                "optionId": "9156090",
+                "optionTitle": "B. ```cpp\r\nstd::sort(coll.begin(), coll.end(), [](int a, int b) { return a > b; });\r\n```"
+            },
+            {
+                "optionId": "9156091",
+                "optionTitle": "C. ```cpp\r\nstruct Cmp {\r\n    bool operator()(int a, int b) const\r\n    {\r\n        return a > b;\r\n    }\r\n};\r\n\r\nstd::sort(coll.begin(), coll.end(), Cmp());\r\n```"
+            },
+            {
+                "optionId": "9156092",
+                "optionTitle": "D. ```cpp\r\nbool Cmp(int a, int b)\r\n{\r\n    return a > b;\r\n}\r\n\r\nstd::sort(coll.begin(), coll.end(), Cmp);\r\n```"
+            }
+        ]
+    },
+    {
+        "subjectId": "2929767",
+        "subjectTitle": "根据C++语言编程规范，对于不用的代码，说法正确的有：",
+        "subjectType": "2",
+        "answer": "8559232&8559233&8559234",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "8559231",
+                "optionTitle": "A. 暂时不用的代码应该留在注释里面，方便以后恢复。"
+            },
+            {
+                "optionId": "8559232",
+                "optionTitle": "B. 废弃的代码应该直接删除，用 /* 和 //， #if 0， #ifdef NEVER_DEFINED 等等方法临时屏蔽都是不允许的。"
+            },
+            {
+                "optionId": "8559233",
+                "optionTitle": "C. 被注释掉的代码，无法被正常维护；当企图恢复使用这段代码时，极有可能引入易被忽略的缺陷。"
+            },
+            {
+                "optionId": "8559234",
+                "optionTitle": "D. 如果要找回已经被删掉的代码，应该通过配置管理工具而不是注释。"
+            }
+        ]
+    },
+    {
+        "subjectId": "2929779",
+        "subjectTitle": "以下哪些是不可重入的函数：（ ）",
+        "subjectType": "2",
+        "answer": "8559077&8559078&8559079&8559080",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "8559077",
+                "optionTitle": "A. rand, srand"
+            },
+            {
+                "optionId": "8559078",
+                "optionTitle": "B. strerror"
+            },
+            {
+                "optionId": "8559079",
+                "optionTitle": "C. strtok"
+            },
+            {
+                "optionId": "8559080",
+                "optionTitle": "D. getenv, getenv_s"
+            }
+        ]
+    },
+    {
+        "subjectId": "2929782",
+        "subjectTitle": "如下代码片段中对map容器删除操作正确的是（）",
+        "subjectType": "2",
+        "answer": "8559110&8559113",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "8559110",
+                "optionTitle": "A. ```cpp\r\nfor (auto beg = _mapContainer.begin(); beg != _mapContainer.end();) {\r\n    if (needToDelete(beg->first)) {\r\n        beg = _mapContainer.erase(beg);\r\n    } else {\r\n        ++beg;\r\n    }\r\n}\r\n```"
+            },
+            {
+                "optionId": "8559111",
+                "optionTitle": "B. ```cpp\r\nfor (auto beg = _mapContainer.begin(); beg != _mapContainer.end(); ++beg) {\r\n    if (needToDelete(beg->first)) {\r\n        _mapContainer.erase(beg);\r\n    }\r\n}\r\n```"
+            },
+            {
+                "optionId": "8559112",
+                "optionTitle": "C. ```cpp\r\nfor (auto beg = _mapContainer.begin(); beg != _mapContainer.end();) {\r\n    if (needToDelete(beg->first)) {\r\n        _mapContainer.erase(++beg);\r\n    } else {\r\n        ++beg;\r\n    }\r\n}\r\n```"
+            },
+            {
+                "optionId": "8559113",
+                "optionTitle": "D. ```cpp\r\nfor (auto beg = _mapContainer.begin(); beg != _mapContainer.end();) {\r\n    if (needToDelete(beg->first)) {\r\n        _mapContainer.erase(beg++);\r\n    } else {\r\n        ++beg;\r\n    }\r\n}\r\n```"
+            }
+        ]
+    },
+    {
+        "subjectId": "2929783",
+        "subjectTitle": "想要使`Func([]{})`调用合法，对于函数g的声明以下可行的有",
+        "subjectType": "2",
+        "answer": "8559118&8559119&8559120",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "8559118",
+                "optionTitle": "A. `void Func(void(*f)());`"
+            },
+            {
+                "optionId": "8559119",
+                "optionTitle": "B. `void Func(std::function<void()> f);`"
+            },
+            {
+                "optionId": "8559120",
+                "optionTitle": "C. `template<typename F> void Func(F f);`"
+            },
+            {
+                "optionId": "8559121",
+                "optionTitle": "D. `void Func(std::function<void*()> f);`"
+            }
+        ]
+    },
+    {
+        "subjectId": "2929829",
+        "subjectTitle": "下列代码都是函数内部声明的局部变量，其中可能会导致栈空间不足的有（）",
+        "subjectType": "2",
+        "answer": "8559227&8559228",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "8559227",
+                "optionTitle": "A. ```cpp\r\nint var[256 * 1024 * 1024];\r\n```"
+            },
+            {
+                "optionId": "8559228",
+                "optionTitle": "B. ```cpp\r\nstd::array<int, 256 * 1024 * 1024> var;\r\n```"
+            },
+            {
+                "optionId": "8559229",
+                "optionTitle": "C. ```cpp\r\nstd::vector<int> var(256 * 1024 * 1024);\r\n```"
+            },
+            {
+                "optionId": "8559230",
+                "optionTitle": "D. ```cpp\r\nstd::string var(256 * 1024 * 1024, 'c');\r\n```"
+            }
+        ]
+    },
+    {
+        "subjectId": "2929833",
+        "subjectTitle": "以下选项，输出为1的有（）",
+        "subjectType": "2",
+        "answer": "8559278&8559279&8559281",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "8559278",
+                "optionTitle": "A. ```cpp\r\nint main()\r\n{\r\n    static int a = 0;\r\n    auto pfn = [=]() mutable {\r\n        a++;\r\n    };\r\n    pfn();\r\n    cout << a << endl;\r\n    return 0;\r\n}\r\n```"
+            },
+            {
+                "optionId": "8559279",
+                "optionTitle": "B. ```cpp\r\nint main()\r\n{\r\n    static int a = 0;\r\n    auto pfn = [&]() mutable {\r\n        a++;\r\n    };\r\n    pfn();\r\n    cout << a << endl;\r\n    return 0;\r\n}\r\n```"
+            },
+            {
+                "optionId": "8559280",
+                "optionTitle": "C. ```cpp\r\nint main()\r\n{\r\n    static int a = 0;\r\n    auto pfn = [a = a]() mutable {\r\n        a++;\r\n    };\r\n    pfn();\r\n    cout << a << endl;\r\n    return 0;\r\n}\r\n```"
+            },
+            {
+                "optionId": "8559281",
+                "optionTitle": "D. ```cpp\r\nint main()\r\n{\r\n    static int a = 0;\r\n    auto pfn = [&a = a]() mutable {\r\n        a++;\r\n    };\r\n    pfn();\r\n    cout << a << endl;\r\n    return 0;\r\n}\r\n```"
+            }
+        ]
+    },
+    {
+        "subjectId": "2929768",
+        "subjectTitle": "下列类/结构体定义中，符合C++语言编程规范中关于构造函数和成员初始化的要求和建议的是（）",
+        "subjectType": "1",
+        "answer": "9458555",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "9458555",
+                "optionTitle": "A. ```cpp\r\nstruct Student {\r\n    int id;\r\n    int age;\r\n    bool isMale;\r\n};\r\n```"
+            },
+            {
+                "optionId": "9458556",
+                "optionTitle": "B. ```cpp\r\nclass VirtualMachine {\r\npublic:\r\n    VirtualMachine(int id) : m_id(id) {}\r\n\r\nprivate:\r\n    int m_id;\r\n    int m_load{0};\r\n};\r\n```"
+            },
+            {
+                "optionId": "9458557",
+                "optionTitle": "C. ```cpp\r\nclass ErrorInfo {\r\npublic:\r\n    ErrorInfo(int id, int level) : errorId_(id), level_(level) {}\r\n\r\nprivate:\r\n    int errorId_;\r\n    int level_;\r\n    unsigned char* dumpInfo_;\r\n    std::string description_;\r\n};\r\n```"
+            },
+            {
+                "optionId": "9458558",
+                "optionTitle": "D. ```cpp\r\nclass LogModule {\r\npublic:\r\n    LogModule(System* sys, IOProcessor* io)\r\n    {\r\n        this->sys = sys;\r\n        this->io = io;\r\n    }\r\n\r\n    LogModule(const LogModule&) = delete;\r\n    LogModule(LogModule&&) = delete;\r\n    LogModule& operator=(const LogModule&) = delete;\r\n    LogModule& operator=(LogModule&&) = delete;\r\n\r\n    virtual ~LogModule()\r\n    {\r\n        sys = nullptr;\r\n        io = nullptr;\r\n    }\r\n\r\nprivate:\r\n    System* sys;\r\n    IOProcessor* io;\r\n    std::vector<int> moduleIds;\r\n};\r\n```"
+            }
+        ]
+    },
+    {
+        "subjectId": "3061766",
+        "subjectTitle": "以下代码片段的输出中，最后一行的数字是（）\r\n```cpp\r\n#include <iostream>\r\n\r\nint Foo();  // forward declaration\r\nint Gear();  // forward declaration\r\nint g_alice = Foo();\r\nint g_bob = Gear();\r\n\r\nint Foo()\r\n{\r\n    std::cout << \"Foo\" << std::endl;\r\n    return g_bob;\r\n}\r\n\r\nint Gear()\r\n{\r\n    std::cout << \"Gear\" << std::endl;\r\n    return 3;\r\n}\r\n\r\nint main()\r\n{\r\n    std::cout << g_alice;\r\n    return 0;\r\n}\r\n```",
+        "subjectType": "1",
+        "answer": "9458560",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "9458559",
+                "optionTitle": "A. 3"
+            },
+            {
+                "optionId": "9458560",
+                "optionTitle": "B. 0"
+            },
+            {
+                "optionId": "9458561",
+                "optionTitle": "C. 可能是0，可能是3"
+            },
+            {
+                "optionId": "9458562",
+                "optionTitle": "D. 随机值"
+            }
+        ]
+    },
+    {
+        "subjectId": "3250476",
+        "subjectTitle": "假设有以下代码：\r\n```cpp\r\nclass MyData {\r\npublic:\r\n    MyData() : value(5) {}\r\n\r\nprivate:\r\n    int value;\r\n};\r\n\r\nvoid Func()\r\n{\r\n    std::vector<MyData> myVector;\r\n    // ……对myVector进行了一些操作\r\n    ____  // 想要添加一个元素到myVector中\r\n}\r\n```\r\n横线处的代码想要添加一个MyData对象到myVector容器中，并且要求添加的这个MyData对象中value成员的值是5。下面哪些代码可以正确完成这个动作？",
+        "subjectType": "2",
+        "answer": "9458544&9458545&9458546",
+        "language": "",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "9458543",
+                "optionTitle": "A. ```cpp\r\nMyData temp;\r\n*(myVector.end()) = temp;\r\n```"
+            },
+            {
+                "optionId": "9458544",
+                "optionTitle": "B. ```cpp\r\nmyVector.push_back(MyData());\r\n```"
+            },
+            {
+                "optionId": "9458545",
+                "optionTitle": "C. ```cpp\r\nmyVector.insert(myVector.end(), MyData());\r\n```"
+            },
+            {
+                "optionId": "9458546",
+                "optionTitle": "D. ```cpp\r\nmyVector.resize(myVector.size() + 1);\r\n```"
+            }
+        ]
+    },
+    {
+        "subjectId": "3254783",
+        "subjectTitle": "以下语句能够实现正确排序的有",
+        "subjectType": "2",
+        "answer": "9458443&9458445",
+        "language": "",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "9458443",
+                "optionTitle": "A. ```cpp\r\nstd::vector<int> coll;\r\n...\r\nstd::sort(coll.begin(), coll.end());\r\n```"
+            },
+            {
+                "optionId": "9458444",
+                "optionTitle": "B. ```cpp\r\nstd::list<int> coll;\r\n...\r\nstd::sort(coll.begin(), coll.end());\r\n```"
+            },
+            {
+                "optionId": "9458445",
+                "optionTitle": "C. ```cpp\r\nstd::deque<int> coll;\r\n...\r\nstd::sort(coll.begin(), coll.end());\r\n```"
+            },
+            {
+                "optionId": "9458446",
+                "optionTitle": "D. ```cpp\r\nstd::queue<int> coll;\r\n...\r\nstd::sort(coll.begin(), coll.end());\r\n```"
+            }
+        ]
+    },
+    {
+        "subjectId": "2939394",
+        "subjectTitle": "针对`std::vector`容器，下列哪一种做法**不可能**提升代码的性能（）",
+        "subjectType": "1",
+        "answer": "11156167",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "11156165",
+                "optionTitle": "A. vector在使用之前，使用reserve申请vector的大小"
+            },
+            {
+                "optionId": "11156166",
+                "optionTitle": "B. 在向vector中插入元素时使用emplace_back()而不是push_back()"
+            },
+            {
+                "optionId": "11156167",
+                "optionTitle": "C. 访问vector元素时，使用at代替[]"
+            },
+            {
+                "optionId": "11156168",
+                "optionTitle": "D. 使用emplace()而不是insert()插入元素"
+            }
+        ]
+    },
+    {
+        "subjectId": "2939397",
+        "subjectTitle": "对于`std::vector<int>`类型的对象myVector，下面哪种方法可以正确获取myVector中所含元素的个数？",
+        "subjectType": "1",
+        "answer": "11160319",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "11160316",
+                "optionTitle": "A. `sizeof(myVector)`"
+            },
+            {
+                "optionId": "11160317",
+                "optionTitle": "B. `sizeof(myVector) / sizeof(int)`"
+            },
+            {
+                "optionId": "11160318",
+                "optionTitle": "C. `myVector.capacity()`"
+            },
+            {
+                "optionId": "11160319",
+                "optionTitle": "D. `myVector.size()`"
+            }
+        ]
+    },
+    {
+        "subjectId": "3058495",
+        "subjectTitle": "以下程序的运行结果是（）\r\n```cpp\r\n#include <iostream>\r\n#include <string>\r\nusing namespace std;\r\n\r\nint main()\r\n{\r\n    string a = \"abc\";\r\n    string b = \"bc\";\r\n    string c = \"bbc\";\r\n    cout << (a < b) << endl;\r\n    cout << (b < c) << endl;\r\n    return 0;\r\n}\r\n```\r\n",
+        "subjectType": "1",
+        "answer": "11051869",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "11051867",
+                "optionTitle": "A. `0 0`"
+            },
+            {
+                "optionId": "11051868",
+                "optionTitle": "B. `0 1`"
+            },
+            {
+                "optionId": "11051869",
+                "optionTitle": "C. `1 0`"
+            },
+            {
+                "optionId": "11051870",
+                "optionTitle": "D. `1 1`"
+            }
+        ]
+    },
+    {
+        "subjectId": "3450321",
+        "subjectTitle": "以下程序的横线处为空缺的代码段。将以下哪个选项中的代码独立填在横线处时，可以保证程序运行后`g_v`的值为3000，同时运行时间最短（ ）\r\n```cpp\r\n#include <thread>\r\n#include <mutex>\r\n#include <atomic>\r\n\r\n_________________ // 需要填入一段代码\r\n\r\nint main()\r\n{\r\n    std::thread t1(Add);\r\n    std::thread t2(Add);\r\n    std::thread t3(Add);\r\n    t1.join();\r\n    t2.join();\r\n    t3.join();\r\n    return 0;\r\n}\r\n```",
+        "subjectType": "1",
+        "answer": "11051885",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "11051883",
+                "optionTitle": "A. ```cpp\r\nint g_v = 0;\r\n\r\nvoid Add()\r\n{\r\n    for (int i = 0; i < 1000; i++) {\r\n        g_v++;\r\n    }\r\n}\r\n```"
+            },
+            {
+                "optionId": "11051884",
+                "optionTitle": "B. ```cpp\r\nint g_v = 0;\r\nstd::mutex g_mutex;\r\n\r\nvoid Add()\r\n{\r\n    for (int i = 0; i < 1000; i++) {\r\n        g_mutex.lock();\r\n        g_v++;\r\n        g_mutex.unlock();\r\n    }\r\n}\r\n```"
+            },
+            {
+                "optionId": "11051885",
+                "optionTitle": "C. ```cpp\r\nstd::atomic<int> g_v{0};\r\n\r\nvoid Add()\r\n{\r\n    for (int i = 0; i < 1000; i++) {\r\n        g_v++;\r\n    }\r\n}\r\n```"
+            },
+            {
+                "optionId": "11051886",
+                "optionTitle": "D. ```cpp\r\nthread_local int g_v = 0;\r\n\r\nvoid Add()\r\n{\r\n    for (int i = 0; i < 1000; i++) {\r\n        g_v++;\r\n    }\r\n}\r\n```"
+            }
+        ]
+    },
+    {
+        "subjectId": "3595372",
+        "subjectTitle": "Data是一个由32个uint32_t组成的数据结构。DataList类的所有成员函数均可被多个线程调用，以下成员函数实现正确的有（）\r\n```cpp\r\nclass DataList {\r\npublic:\r\n    void AddToList(const Data &data);\r\n    void DelFromList();\r\n    Data &GetListHead();\r\n    int PopListTail(Data &data);\r\n    bool Contains(const Data &dataToFind);\r\nprivate:\r\n    std::list<Data> m_list;\r\n    std::mutex m_mutex;\r\n};\r\n```",
+        "subjectType": "2",
+        "answer": "11160429&11160430",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "11160429",
+                "optionTitle": "A. ```cpp\r\nvoid DataList::AddToList(const Data &data)\r\n{\r\n    std::lock_guard<std::mutex> guard(m_mutex);\r\n    m_list.push_back(data);\r\n}\r\n```"
+            },
+            {
+                "optionId": "11160430",
+                "optionTitle": "B. ```cpp\r\nvoid DataList::DelFromList()\r\n{\r\n    std::lock_guard<std::mutex> guard(m_mutex);\r\n    if (!m_list.empty()) {\r\n        m_list.pop_back();\r\n    }\r\n}\r\n```"
+            },
+            {
+                "optionId": "11160431",
+                "optionTitle": "C. ```cpp\r\nData &DataList::GetListHead()\r\n{\r\n    if (m_list.size() > 0) {\r\n        return m_list.front();\r\n    }\r\n    static Data data;\r\n    return data;\r\n}\r\n```"
+            },
+            {
+                "optionId": "11160432",
+                "optionTitle": "D. ```cpp\r\nint DataList::PopListTail(Data &data)\r\n{\r\n    if (!m_list.empty()) {\r\n        std::lock_guard<std::mutex> guard(m_mutex);\r\n        data = m_list.back();\r\n        m_list.pop_back();\r\n        return 0;\r\n    }\r\n    return -1;\r\n}\r\n```"
+            }
+        ]
+    },
+    {
+        "subjectId": "3595356",
+        "subjectTitle": "以下代码的输出结果为（）\n```cpp\n#include <iostream>\n#include <string>\n\nusing namespace std;\n\nint main ()\n{\n    string s1 = \"1\";\n    string s2 = \"2\";\n    s1 = s2 + s1;\n    cout << s1;\n    return 0;\n}\n```",
+        "subjectType": "1",
+        "answer": "11440080",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "11440080",
+                "optionTitle": "A. 打印出：21"
+            },
+            {
+                "optionId": "11440081",
+                "optionTitle": "B. 打印出：12"
+            },
+            {
+                "optionId": "11440082",
+                "optionTitle": "C. 打印出：3"
+            },
+            {
+                "optionId": "11440083",
+                "optionTitle": "D. 编译出错"
+            }
+        ]
+    },
+    {
+        "subjectId": "3058359",
+        "subjectTitle": "以下为两个文件中的代码片段：\r\na.cpp\r\n```cpp\r\nint Foo()\r\n{\r\n    static int alice = 7;\r\n    return alice;\r\n}\r\n```\r\nb.cpp\r\n```cpp\r\nextern int Foo();\r\n\r\nint g_bob = Foo();\r\n\r\nint main()\r\n{\r\n    std::cout << g_bob;\r\n    return 0;\r\n}\r\n```\r\n这两个文件编译链接成一个程序，运行结果输出为（）",
+        "subjectType": "1",
+        "answer": "10433470",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "10433470",
+                "optionTitle": "A. 7"
+            },
+            {
+                "optionId": "10433471",
+                "optionTitle": "B. 0"
+            },
+            {
+                "optionId": "10433472",
+                "optionTitle": "C. 可能是0，也可能是7"
+            },
+            {
+                "optionId": "10433473",
+                "optionTitle": "D. 随机值"
+            }
+        ]
+    },
+    {
+        "subjectId": "1584897049273643009",
+        "subjectTitle": "根据C++语言编程规范，下列场景不能使用`rand()`函数的有（）",
+        "subjectType": "2",
+        "answer": "1584897052381622273&1584897052381622274&1584897052381622275&1584897052385816578",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "1584897052381622273",
+                "optionTitle": "A. Web会话标识SessionID的生成"
+            },
+            {
+                "optionId": "1584897052381622274",
+                "optionTitle": "B. 挑战握手验证协议（CHAP）中挑战码（challenge）的生成"
+            },
+            {
+                "optionId": "1584897052381622275",
+                "optionTitle": "C. 短信验证码的随机数生成"
+            },
+            {
+                "optionId": "1584897052385816578",
+                "optionTitle": "D. 用于密码算法用途（例如用于生成IV、盐值、密钥等）的随机数生成"
+            }
+        ]
+    },
+    {
+        "subjectId": "4006764",
+        "subjectTitle": "如下代码存在哪种坏味道（请忽略不同编程语言的规范差异）（ ）\r\n```cpp\r\nclass User {\r\nprivate:\r\n    ContactInfo contactInfo;\r\n\r\npublic:\r\n    void GetUserAddress(Address& address)\r\n    {\r\n        address.Country = contactInfo.GetCountry();\r\n        address.City = contactInfo.GetCity();\r\n        address.Street = contactInfo.GetStreet();\r\n        address.Community = contactInfo.GetCommunity();\r\n        address.Building = contactInfo.GetBuilding();\r\n        address.Floor = contactInfo.GetFloor();\r\n    }\r\n};\r\n```",
+        "subjectType": "1",
+        "answer": "11717249",
+        "language": "",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "11717249",
+                "optionTitle": "A. 依恋情结（ Feature Envy）"
+            },
+            {
+                "optionId": "11717250",
+                "optionTitle": "B. 数据泥团（Data Clumps）"
+            },
+            {
+                "optionId": "11717251",
+                "optionTitle": "C. 中间人（Middle Man）"
+            },
+            {
+                "optionId": "11717252",
+                "optionTitle": "D. 狎昵关系（Inappropriate Intimacy）/内幕交易（Insider Trading）"
+            }
+        ]
+    },
+    {
+        "subjectId": "3919584",
+        "subjectTitle": "根据《身份和访问管理安全设计规范》，以下哪种情况会生成安全告警（ ）",
+        "subjectType": "1",
+        "answer": "11426909",
+        "language": "",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "11426907",
+                "optionTitle": "A. 用户每次登录认证失败"
+            },
+            {
+                "optionId": "11426908",
+                "optionTitle": "B. 系统电源供电超过安全电压阈值"
+            },
+            {
+                "optionId": "11426909",
+                "optionTitle": "C. 身份认证凭证即将过期或已过期"
+            },
+            {
+                "optionId": "11426910",
+                "optionTitle": "D. 核心业务模块启动失败"
+            }
+        ]
+    },
+    {
+        "subjectId": "3678138",
+        "subjectTitle": "如下代码重构时推荐使用哪种设计模式（请忽略不同语言的规范和语法差异）（ ）\r\n```cpp\r\nclass Object {\r\npublic:\r\n    void ExecuteCmd(uint32_t cmd)\r\n    {\r\n        if (mode == WORKING) {\r\n            DoSomething();\r\n            mode = GetNewMode(cmd);\r\n        } else if (mode == REST) {\r\n            DoOtherthings();\r\n            mode = GetNewMode(cmd);\r\n        } else if (/* ... */) {\r\n            /* ... ... */\r\n        }\r\n    }\r\nprivate:\r\n    uint32_t mode;\r\n};\r\n```\r\n",
+        "subjectType": "1",
+        "answer": "11426958",
+        "language": "",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "11426955",
+                "optionTitle": "A. 装饰者(Decorator)模式"
+            },
+            {
+                "optionId": "11426956",
+                "optionTitle": "B. 职责链(Chain of Responsibility)模式"
+            },
+            {
+                "optionId": "11426957",
+                "optionTitle": "C. 策略(Strategy)模式"
+            },
+            {
+                "optionId": "11426958",
+                "optionTitle": "D. 状态(State)模式"
+            }
+        ]
+    },
+    {
+        "subjectId": "3247175",
+        "subjectTitle": "有以下枚举和变量的定义：\r\n```cpp\r\nenum class Color { RED, GREEN, BLUE };\r\nColor myColor{Color::BLUE};\r\nint var{3};\r\n```\r\n则下列某函数内部的代码片段中，违反了C++语言编程规范的是（）",
+        "subjectType": "1",
+        "answer": "10731828",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "10731828",
+                "optionTitle": "A. ```cpp\r\nmyColor = static_cast<Color>(var);\r\n```"
+            },
+            {
+                "optionId": "10731829",
+                "optionTitle": "B. ```cpp\r\nvar = static_cast<int>(myColor);\r\n```"
+            },
+            {
+                "optionId": "10731830",
+                "optionTitle": "C. ```cpp\r\nconstexpr int offset = 5;\r\nvar = static_cast<int>(myColor) - offset;\r\n```"
+            },
+            {
+                "optionId": "10731831",
+                "optionTitle": "D. ```cpp\r\nvar = static_cast<int>(Color::GREEN);\r\n```"
+            }
+        ]
+    },
+    {
+        "subjectId": "3951477",
+        "subjectTitle": "下面代码符合《C++语言编程规范》中关于表达式的要求和建议的是（）",
+        "subjectType": "1",
+        "answer": "11548159",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "11548157",
+                "optionTitle": "A. ```cpp\r\nbool isValid = ...\r\nif (isValid == true) { \r\n    ...\r\n} \r\n```\r\n"
+            },
+            {
+                "optionId": "11548158",
+                "optionTitle": "B. ```cpp\r\nbool isValid = ...\r\nif (true == isValid) { \r\n    ...\r\n}\r\n```\r\n"
+            },
+            {
+                "optionId": "11548159",
+                "optionTitle": "C. ```cpp\r\nbool isValid = ...\r\nif (!isValid) { \r\n    ...\r\n} \r\n```\r\n"
+            },
+            {
+                "optionId": "11548160",
+                "optionTitle": "D. ```cpp\r\nbool isValid = ...\r\nif (isValid != false) { \r\n    ...\r\n}\r\n```\r\n"
+            }
+        ]
+    },
+    {
+        "subjectId": "1584894953308631042",
+        "subjectTitle": "需求分析的输出应满足需求质量要求，如下哪些输出违背了可验证性准则（ ）",
+        "subjectType": "2",
+        "answer": "1584894962766786561&1584894962770980865&1584894962770980867",
+        "language": "",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "1584894962766786561",
+                "optionTitle": "A. 新老版本保持兼容"
+            },
+            {
+                "optionId": "1584894962770980865",
+                "optionTitle": "B. 新单板支持快速启动"
+            },
+            {
+                "optionId": "1584894962770980866",
+                "optionTitle": "C. 用户密码输入错误超过5次时，提示用户“对不起，您密码重试次数已达到限制”"
+            },
+            {
+                "optionId": "1584894962770980867",
+                "optionTitle": "D. 描述系统性能指标需求为“系统正常的响应时间应少于2秒”"
+            }
+        ]
+    },
+    {
+        "subjectId": "3384541",
+        "subjectTitle": "针对售前、开局、现网运维几个阶段，需提供配套安全方案、资料。下面对于安全配置指南、安全加固指南、内置账号清单的描述，正确的有（ ）",
+        "subjectType": "2",
+        "answer": "10393857&10393858&10393859&10393860",
+        "language": "",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "10393857",
+                "optionTitle": "A. 产品的资料须包含安全配置/安全加固的内容。其中，安全配置是指针对产品业务安全应用，需要启用哪些安全选项，配置哪些内容。（对于需要通过对产品开局时进行安全策略配置才能生效的安全功能，需要提供此部分内容）。安全加固是指主要包括操作系统、数据库或WEB服务器等加固内容，需要包含具体的加固内容和操作步骤。"
+            },
+            {
+                "optionId": "10393858",
+                "optionTitle": "B. 面向最终用户的手机、平板、PC、车机、电源类产品，产品已提供了配置向导等安全配置手段，做到了默认安全配置，不强制要求提供对应产品的安全配置/安全加固的内容。"
+            },
+            {
+                "optionId": "10393859",
+                "optionTitle": "C. 产品发布的资料中须提供产品缺省内置的账号清单，可单独提供文档，或包含在安全白皮书等资料手册中。"
+            },
+            {
+                "optionId": "10393860",
+                "optionTitle": "D. 使用嵌入式OS的产品，出厂前已对OS做了裁剪、配置加固等，也不提供再配置的能力，不强制要求提供对应产品的安全配置/安全加固的内容。"
+            }
+        ]
+    },
+    {
+        "subjectId": "1584900965881163777",
+        "subjectTitle": "每一种UML建模图都对应有各自不同的核心建模元素，其中顺序图（Sequence Diagram）的关键建模元素有哪些（  ）",
+        "subjectType": "2",
+        "answer": "1584900973326053378&1584900973326053380",
+        "language": "",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "1584900973321859074",
+                "optionTitle": "A. 控制流（Control Flow）"
+            },
+            {
+                "optionId": "1584900973326053378",
+                "optionTitle": "B. 对象/角色（Object/Role）"
+            },
+            {
+                "optionId": "1584900973326053379",
+                "optionTitle": "C. 状态（State）"
+            },
+            {
+                "optionId": "1584900973326053380",
+                "optionTitle": "D. 消息（Message）"
+            }
+        ]
+    },
+    {
+        "subjectId": "3689023",
+        "subjectTitle": "对于`std::vector<int> months = {1, 2, 3}`，下面哪些遍历方式可以正确打印出`months`中的所有元素？（ ）",
+        "subjectType": "2",
+        "answer": "11548311&11548312&11548313",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "11548310",
+                "optionTitle": "A. ```cpp\r\nfor (size_t i = 0; i <= months.size(); ++i) {\r\n    std::cout << months[i];\r\n}\r\n```"
+            },
+            {
+                "optionId": "11548311",
+                "optionTitle": "B. ```cpp\r\nfor (std::vector<int>::iterator iter = months.begin(); iter != months.end(); ++iter) {\r\n    std::cout << *iter;\r\n}\r\n```"
+            },
+            {
+                "optionId": "11548312",
+                "optionTitle": "C. ```cpp\r\nfor (auto iter = months.begin(); iter != months.end(); ++iter) {\r\n    std::cout << *iter;\r\n}\r\n```"
+            },
+            {
+                "optionId": "11548313",
+                "optionTitle": "D. ```cpp\r\nfor (auto month : months) {\r\n    std::cout << month;\r\n}\r\n```"
+            }
+        ]
+    },
+    {
+        "subjectId": "2939413",
+        "subjectTitle": "假设foo.h会被多个cpp文件包含，则以下代码片段中，`Foo::foo`是内联函数且实现正确的有（）",
+        "subjectType": "2",
+        "answer": "10635789&10635790",
+        "language": "c",
+        "exam": "46675",
+        "optionList": [
+            {
+                "optionId": "10635789",
+                "optionTitle": "A. 文件foo.h的内容(头文件已通过宏保护防止重复包含)\r\n```cpp\r\nclass Foo {\r\npublic:\r\n    int foo() { return bar; }\r\nprivate:\r\n    int bar;\r\n};\r\n```"
+            },
+            {
+                "optionId": "10635790",
+                "optionTitle": "B. 文件foo.h的内容(头文件已通过宏保护防止重复包含)\r\n```cpp\r\nclass Foo {\r\npublic:\r\n    int foo();\r\nprivate:\r\n    int bar;\r\n};\r\n\r\ninline int Foo::foo()\r\n{\r\n    return bar;\r\n}\r\n```"
+            },
+            {
+                "optionId": "10635791",
+                "optionTitle": "C. 文件foo.h的内容(头文件已通过宏保护防止重复包含)\r\n```cpp\r\nclass Foo {\r\npublic:\r\n    int foo();\r\nprivate:\r\n    int bar;\r\n};\r\n```\r\n文件foo.cpp的内容\r\n```cpp\r\nint Foo::foo()\r\n{\r\n    return bar;\r\n}\r\n```"
+            },
+            {
+                "optionId": "10635792",
+                "optionTitle": "D. 文件foo.h的内容(头文件已通过宏保护防止重复包含)\r\n```cpp\r\nclass Foo {\r\npublic:\r\n    int foo();\r\nprivate:\r\n    int bar;\r\n};\r\n```\r\n文件foo.cpp的内容\r\n```cpp\r\ninline int Foo::foo()\r\n{\r\n    return bar;\r\n}\r\n```"
+            }
+        ]
+    }
+]
