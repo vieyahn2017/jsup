@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>在线考试</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <a href="./" id="homeLink" class="brand">在线考试</a>
+      <span id="modeBadge" class="mode-badge" hidden></span>
+    </div>
+    <div class="topbar-right">
+      <span id="examMeta" class="exam-meta"></span>
+      <label id="answerToggleWrap" class="answer-toggle" hidden>
+        <input id="showAnswer" type="checkbox" checked>
+        <span>显示答案</span>
+      </label>
+    </div>
+  </header>
+
+  <main id="app" class="app">
+    <div class="empty-state">正在加载考试数据…</div>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

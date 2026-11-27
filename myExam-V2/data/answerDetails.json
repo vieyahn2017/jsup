@@ -1,0 +1,211 @@
+[
+  {
+    "examResultId": "1795791432775149",
+    "userId": "local",
+    "examName": "AI能力认证L2",
+    "examId": "2088202843231580161",
+    "score": 90,
+    "passScore": 60,
+    "paperScore": 100,
+    "examSettingTime": 0,
+    "answerRightNums": 25,
+    "answerWrongNums": 5,
+    "totalSubjectNums": 30,
+    "startAnswerTime": "2026-11-27 22:54:32",
+    "endAnswerTime": "2026-11-27 22:57:12",
+    "subjectList": [
+      {
+        "subjectId": "2088200589599285249",
+        "answer": "2088200590698193295",
+        "answerRight": 1
+      },
+      {
+        "subjectId": "2097935997992607745",
+        "answer": "2097936001524211935",
+        "answerRight": 1
+      },
+      {
+        "subjectId": "2097935998265237505",
+        "answer": "2097936001524212009",
+        "answerRight": 1
+      },
+      {
+        "subjectId": "2097935999645163522",
+        "answer": "2097936001528406400",
+        "answerRight": 1
+      },
+      {
+        "subjectId": "2097935999884238850",
+        "answer": "2097936001528406496",
+        "answerRight": 1
+      },
+      {
+        "subjectId": "2088200587485356033",
+        "answer": "2088200590698193010",
+        "answerRight": 1
+      },
+      {
+        "subjectId": "2088200587632156673",
+        "answer": "2088200590698193034",
+        "answerRight": 1
+      },
+      {
+        "subjectId": "2088200588290662401",
+        "answer": "2088200590698193104",
+        "answerRight": 1
+      },
+      {
+        "subjectId": "2097935998906966018",
+        "answer": "2097936001528406197",
+        "answerRight": 1
+      },
+      {
+        "subjectId": "2097935999099904001",
+        "answer": "2097936001528406241",
+        "answerRight": 1
+      },
+      {
+        "subjectId": "2097935998370095105",
+        "answer": "2097936001524212051&2097936001524212050&2097936001524212052",
+        "answerRight": 1
+      },
+      {
+        "subjectId": "2100484034208092162",
+        "answer": "2100484034874986508&2100484034874986507&2100484034874986509",
+        "answerRight": 1
+      },
+      {
+        "subjectId": "2100484132153499650",
+        "answer": "2100484132501626882&2100484132501626883&2100484132501626884",
+        "answerRight": 1
+      },
+      {
+        "subjectId": "2100521882755948546",
+        "answer": "2100521882831446117&2100521882831446116&2100521882831446118",
+        "answerRight": 1
+      },
+      {
+        "subjectId": "2088200585610502146",
+        "answer": "2088200590693998644&2088200590693998643&2088200590693998642",
+        "answerRight": 1
+      },
+      {
+        "subjectId": "2088200589834166273",
+        "answer": "2088200590698193339&2088200590698193338&2088200590698193340&2088200590698193341",
+        "answerRight": 1
+      },
+      {
+        "subjectId": "2097935997627703297",
+        "answer": "2097936001524211804&2097936001524211805&2097936001524211806&2097936001524211807",
+        "answerRight": 1
+      },
+      {
+        "subjectId": "2097935998378483714",
+        "answer": "2097936001528406018&2097936001528406017&2097936001528406019&2097936001528406020",
+        "answerRight": 1
+      },
+      {
+        "subjectId": "2097936000333029378",
+        "answer": "2097936001528406594&2097936001528406595&2097936001528406596&2097936001528406597",
+        "answerRight": 1
+      },
+      {
+        "subjectId": "2097936000354000898",
+        "answer": "2097936001528406606&2097936001528406607&2097936001528406608&2097936001528406609",
+        "answerRight": 1
+      },
+      {
+        "subjectId": "2088200590027104257",
+        "answer": "对",
+        "answerRight": 1
+      },
+      {
+        "subjectId": "2097935999204761602",
+        "answer": "对",
+        "answerRight": 1
+      },
+      {
+        "subjectId": "2097935999225733121",
+        "answer": "对",
+        "answerRight": 1
+      },
+      {
+        "subjectId": "2097936000093954050",
+        "answer": "对",
+        "answerRight": 1
+      },
+      {
+        "subjectId": "2097936001142530049",
+        "answer": "对",
+        "answerRight": 1
+      },
+      {
+        "subjectId": "2097936001163501570",
+        "answer": "对",
+        "answerRight": 0
+      },
+      {
+        "subjectId": "2097936000177840129",
+        "answer": "",
+        "answerRight": 0
+      },
+      {
+        "subjectId": "2097935999045378049",
+        "answer": "",
+        "answerRight": 0
+      },
+      {
+        "subjectId": "2097935999473197057",
+        "answer": "",
+        "answerRight": 0
+      },
+      {
+        "subjectId": "2100484565680943105",
+        "answer": "",
+        "answerRight": 0
+      }
+    ]
+  },
+  {
+    "examResultId": "2126180714089484289",
+    "userId": "12345",
+    "examName": "AI能力认证L2",
+    "examId": "2088202843231580161",
+    "score": 20.0,
+    "passScore": 60.0,
+    "paperScore": 100.0,
+    "examSettingTime": 30,
+    "answerRightNums": 1,
+    "answerWrongNums": 4,
+    "totalSubjectNums": 5,
+    "startAnswerTime": "2026-11-27 13:05:59",
+    "endAnswerTime": "2026-11-27 13:11:15",
+    "subjectList": [
+      {
+        "subjectId": "2088200588953362433",
+        "answer": "2088200590698193186",
+        "answerRight": 0
+      },
+      {
+        "subjectId": "2088200589142106114",
+        "answer": "2088200590698193219",
+        "answerRight": 1
+      },
+      {
+        "subjectId": "2088200588882059266",
+        "answer": "2088200590698193219",
+        "answerRight": 0
+      },
+      {
+        "subjectId": "2088200589481844737",
+        "answer": "",
+        "answerRight": 0
+      },
+      {
+        "subjectId": "2088200589599285249",
+        "answer": "",
+        "answerRight": 0
+      }
+    ]
+  }
+]
